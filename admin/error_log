@@ -1,0 +1,20 @@
+[09-Apr-2026 07:44:43 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'ygmanpow_glowmax.services' doesn't exist in /home/ygmanpow/glowmaxglobal.com/admin/dashboard.php:32
+Stack trace:
+#0 /home/ygmanpow/glowmaxglobal.com/admin/dashboard.php(32): mysqli->query()
+#1 {main}
+  thrown in /home/ygmanpow/glowmaxglobal.com/admin/dashboard.php on line 32
+[09-Apr-2026 07:44:48 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'ygmanpow_glowmax.services' doesn't exist in /home/ygmanpow/glowmaxglobal.com/admin/dashboard.php:32
+Stack trace:
+#0 /home/ygmanpow/glowmaxglobal.com/admin/dashboard.php(32): mysqli->query()
+#1 {main}
+  thrown in /home/ygmanpow/glowmaxglobal.com/admin/dashboard.php on line 32
+[14-Apr-2026 13:19:18 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'ygmanpow_glowmax.services' doesn't exist in /home/ygmanpow/glowmaxglobal.com/admin/dashboard.php:32
+Stack trace:
+#0 /home/ygmanpow/glowmaxglobal.com/admin/dashboard.php(32): mysqli->query()
+#1 {main}
+  thrown in /home/ygmanpow/glowmaxglobal.com/admin/dashboard.php on line 32
+[15-Apr-2026 05:28:29 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'ygmanpow_glowmax.services' doesn't exist in /home/ygmanpow/glowmaxglobal.com/admin/dashboard.php:32
+Stack trace:
+#0 /home/ygmanpow/glowmaxglobal.com/admin/dashboard.php(32): mysqli->query()
+#1 {main}
+  thrown in /home/ygmanpow/glowmaxglobal.com/admin/dashboard.php on line 32
